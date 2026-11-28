@@ -1,0 +1,70 @@
+# accur8
+
+> accur8 is payroll software and biometric attendance software for Indian businesses: restaurants, factories, shops, offices, HR teams and accountants. Fingerprint and RFID punches, shifts, overtime, leave and salary advances flow into accurate monthly salary calculation and payslips, online or offline.
+
+Website: https://accur8.in/
+Contact: payroll@pastelframes.com | Phone: +91 96265 64050
+Location: Salem, Tamil Nadu, India
+Platforms: Windows, macOS, Linux, iOS, Android (owner app and employee app)
+
+## What accur8 does
+- Automatic monthly salary, overtime, and deduction calculation without Excel errors
+- Biometric fingerprint and RFID card attendance flowing straight into payroll
+- Offline attendance capture and payroll continuity with automatic cloud sync
+- Employee leave requests, manager approvals, and automatic unpaid leave adjustment
+- Staff salary advance tracking with automatic monthly instalment deductions
+- Instant payslips and salary register exports for HR, accountants, and owners
+- Multi-branch workforce management for factories, retail, warehouses, and offices
+
+## How it works
+1. Scan: Fingerprint or RFID card punch
+2. Sync: Online or offline, nothing lost
+3. Approve: Leave and advances confirmed
+4. Calculate: Salary, overtime and deductions
+5. Payslip: Sent to the employee app
+
+## Who it is for
+- Restaurants and cafés: shift-based fingerprint/RFID attendance, late marks, overtime and advances, branch by branch
+- Factories and workshops: shift and overtime rules into monthly salary, salary registers for accountants
+- Shops and retail outlets: many stores from one owner view with branch and role access
+- Offices and small businesses: replaces Excel salary sheets and paper attendance registers
+
+## Frequently asked questions
+
+### What is accur8 payroll software?
+accur8 is payroll and biometric attendance software for Indian businesses. It connects fingerprint and RFID attendance, shifts, overtime, leave and salary advances to automatic monthly salary calculation and payslips, online or offline.
+
+### Is accur8 payroll software suitable for small businesses in India?
+Yes. accur8 suits small and growing Indian businesses that still run salaries on Excel sheets and paper attendance registers, including restaurants, shops, factories and offices. You can start with one branch and add more as your team grows.
+
+### Can accur8 be used for restaurant staff attendance and salary?
+Yes. Staff punch in with a fingerprint or RFID card on the accur8 terminal, and shift hours, late marks, overtime and advances flow into the monthly salary. Outlets can be organised branch by branch in one owner view.
+
+### How does biometric attendance connect to payroll in accur8?
+The accur8 terminal reads fingerprints and RFID cards and syncs each punch, online or offline. Work hours, overtime and late marks then flow straight into the pay run, so nothing is typed twice.
+
+### Does accur8 replace Excel salary sheets and paper attendance registers?
+Yes. Attendance, leave, advances and salary calculation live in one system, and you can export salary registers and attendance summaries to Excel or PDF whenever your accountant needs them.
+
+### How do I book an accur8 payroll demo?
+Click Book a demo and share your name, phone number, business name, city and team size. We will set up accur8 payroll and biometric attendance around your team.
+
+### Does accur8 payroll work without internet?
+Yes. You can keep marking biometric attendance, approving leave, and updating records offline. All changes sync automatically to the cloud when the internet connection returns.
+
+### Which devices does accur8 run on?
+accur8 runs on Windows, macOS, Linux, iOS, and Android, so business owners, accountants, and employees can use whatever device they already have.
+
+### How do salary advances get deducted?
+You set the advance amount and the number of monthly instalments. Each payslip automatically deducts one instalment and shows the remaining balance until it reaches zero.
+
+### Do employees need their own app for payslips and leave?
+Employees can use the accur8 employee app to download payslips, check leave balances, apply for leave, and track advances. Daily attendance is recorded on the accur8 terminal with a fingerprint or RFID card.
+
+### Can I manage more than one branch and export salary registers?
+Yes. Employees, shifts, biometric attendance, and payroll can be organised by branch and role in one owner view, with Excel and PDF exports for salary registers, attendance summaries, and advance ledgers.
+
+## Pages
+- [Home](https://accur8.in/): product overview, workflow, features, product tour, supported devices and FAQ
+- [FAQ](https://accur8.in/#faq): answers about offline use, devices, advances, employee app and branches
+- [Book a demo](https://accur8.in/#demo): request a short payroll demo
